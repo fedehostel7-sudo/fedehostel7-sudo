@@ -1,16 +1,13 @@
-## Hi there 👋
+# Federico Rodríguez Páez
 
-<!--
-**fedehostel7-sudo/fedehostel7-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sculptor in iron, metal, mirror, rust and welding. Poet. Founder of **[Montepilatus, Paseo de Arte](https://federicorodriguezpaez.com/montepilatus/)**, a free-admission art walk in Punta del Este, Uruguay, with more than 200 works by 29 artists.
 
-Here are some ideas to get you started:
+![The courtyard of Montepilatus at night](montepilatus.jpg)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Open source
+
+**[Taller](https://github.com/fedehostel7-sudo/taller)**: oil and pastel in the browser, free, in English and Spanish. [Paint now](https://federicorodriguezpaez.com/taller/).
+
+### Elsewhere
+
+[Website](https://federicorodriguezpaez.com) · [Wikidata](https://www.wikidata.org/wiki/Q137522248) · [ORCID](https://orcid.org/0009-0001-5702-9790) · [Instagram](https://www.instagram.com/fede.viajarte)
