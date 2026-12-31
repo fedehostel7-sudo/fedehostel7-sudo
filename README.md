@@ -5,9 +5,9 @@
 *Sueldo esculturas de hierro y espejo en Punta del Este, Uruguay. También hago obras para la pantalla. Estas tres se abren ahora, en el teléfono o en la computadora, gratis y sin cuenta.*
 
 <p>
-<a href="https://fedehostel7-sudo.github.io/la-misma-cocina/?lang=en"><img src="img/la-misma-cocina.jpg" width="32%" alt="The Same Kitchen: a plan at night, golden light from the left and blue light from the right, two tables almost in the same spot."></a>
-<a href="https://fedehostel7-sudo.github.io/pleamar/taller.html?lang=en"><img src="img/taller.jpg" width="32%" alt="Taller: one sunset over the sea, the left half in oil and the right half turned to rusted iron."></a>
-<a href="https://fedehostel7-sudo.github.io/pleamar/?lang=en"><img src="img/pleamar.jpg" width="32%" alt="Pleamar: a ring of copper and blued steel, cut in pieces that almost meet, by the sea."></a>
+<a href="https://fedehostel7-sudo.github.io/la-misma-cocina/"><img src="img/la-misma-cocina.jpg" width="32%" alt="The Same Kitchen: a plan at night, golden light from the left and blue light from the right, two tables almost in the same spot."></a>
+<a href="https://fedehostel7-sudo.github.io/pleamar/taller.html"><img src="img/taller.jpg" width="32%" alt="Taller: one sunset over the sea, the left half in oil and the right half turned to rusted iron."></a>
+<a href="https://fedehostel7-sudo.github.io/pleamar/"><img src="img/pleamar.jpg" width="32%" alt="Pleamar: a ring of copper and blue metal, cut in pieces that almost meet, by the sea."></a>
 </p>
 
 **La misma cocina · The Same Kitchen.** Two people draw the kitchen they shared, each from memory. Then both drawings light the same room.<br>
@@ -20,9 +20,10 @@
 
 **Pleamar.** Turn a cut sculpture until its pieces meet. With a print studio and a 30-minute class for schools.<br>
 *Girá una escultura cortada hasta que sus pedazos se unan. Con mesa de grabado y una clase de 30 minutos para escuelas.*<br>
-[**Open**](https://fedehostel7-sudo.github.io/pleamar/?lang=en) · [**Abrir**](https://fedehostel7-sudo.github.io/pleamar/?lang=es) · [Class / Aula](https://fedehostel7-sudo.github.io/pleamar/aula/) · [Code](https://github.com/fedehostel7-sudo/pleamar)
+[**Open**](https://fedehostel7-sudo.github.io/pleamar/?lang=en) · [**Abrir**](https://fedehostel7-sudo.github.io/pleamar/?lang=es) · [Class](https://fedehostel7-sudo.github.io/pleamar/aula/index.html?lang=en) · [Aula](https://fedehostel7-sudo.github.io/pleamar/aula/index.html?lang=es) · [Aula em português](https://fedehostel7-sudo.github.io/pleamar/aula/index.html?lang=pt) · [Code](https://github.com/fedehostel7-sudo/pleamar)
 
-All open source: use them, change them, put them on your own site. / *Código abierto: usalos, cambialos, ponelos en tu web.*
+The code of all three is open, under the MIT licence: use it, change it, put it on your own site. See each README for images, teaching materials and third-party credits.<br>
+*El código de las tres es abierto, con licencia MIT: usalo, cambialo, ponelo en tu web. Las condiciones de imágenes, guías y créditos de terceros están en cada README.*
 
 ## In iron / En hierro
 
