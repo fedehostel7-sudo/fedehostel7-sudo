@@ -24,7 +24,9 @@ test('unique link labels and the three covers in reading order',()=>{
     assert.equal(links.length,new Set(links.map(([label])=>label)).size);
     assert.deepEqual(Array.from(md.matchAll(/<a href="https:\/\/fedehostel7-sudo\.github\.io\/([^"]+)">/g),m=>m[1]),works);
     const urls=links.map(([,url])=>url);
-    for(const site of works) for(const lang of ['en','es']) assert.ok(urls.includes('https://'+domain+'/'+site+'?lang='+lang));
+    for(const site of works) for(const lang of ['en','es','pt']) assert.ok(urls.includes('https://'+domain+'/'+site+'?lang='+lang));
     for(const lang of ['es','en','pt']) assert.ok(urls.includes('https://'+domain+'/pleamar/aula/index.html?lang='+lang));
     for(const project of ['pleamar','taller','la-misma-cocina']) assert.ok(urls.includes('https://github.com/fedehostel7-sudo/'+project));
 });
+
+test('photographs keep their shape on a phone',()=>assert.doesNotMatch(md,/<img[^>]*height=/));
